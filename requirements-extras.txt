@@ -1,0 +1,9 @@
+# Optional extras — install only for the module that needs them.
+
+# Lab 08 (multi-agent). The lab notebook installs these itself; listed here for reference.
+pyautogen<0.3              # 0.2.x line keeps the `import autogen` + config_list API used in the lab
+crewai
+
+# Lab 06 (fine-tuning) is designed for Google Colab with a GPU runtime. Its first cell installs:
+#   unsloth, trl<0.9.0, peft, accelerate, bitsandbytes
+# Do not install these into your everyday environment.
