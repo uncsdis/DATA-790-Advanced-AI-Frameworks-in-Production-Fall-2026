@@ -1,4 +1,4 @@
-# DATA 790 — Advanced AI Frameworks in Production (Fall 2026)
+# DATA 790 — Advanced AI Frameworks in Production (Spring 2027)
 
 Lab and demo notebooks for DATA 790 in the UNC Master of Applied Data Science program.
 Course designer & instructor: **Dr. Grant Glass** · Live sessions Mondays 7:45–9:15pm ET on Zoom.
@@ -15,9 +15,11 @@ pip install -r requirements.txt
 cp .env.example .env                                     # then paste your key into .env
 ```
 
+The repository name still says Fall 2026. It is the current one.
+
 Your personal API key arrives via **Canvas Inbox** from Dr. Glass. Put it in `.env` as `UNC_AI_API_KEY=...` and nowhere else — `.env` is gitignored, notebooks are not, and notebooks get submitted. Lost or leaked a key? Message Dr. Glass; a fresh one is issued, no penalty.
 
-**Requirements:** Python 3.10+, Jupyter (or VS Code), Git, Docker Desktop (Modules 10–11). Lab 6 (fine-tuning) is built for Google Colab with a GPU runtime.
+**Requirements:** Python 3.10+, Jupyter (or VS Code), Git, the Azure CLI (from Module 3), Docker Desktop (Modules 10–11). Lab 6 (fine-tuning) is built for Google Colab with a GPU runtime.
 
 ## The one API you'll use all semester
 
@@ -40,22 +42,22 @@ That's it. LangChain, LangGraph, CrewAI, and AutoGen all pick up the gateway aut
 
 | Week of | Module | Notebook(s) | Due (ET) |
 |---|---|---|---|
-| Aug 17 | Kickoff | `labs/Lab_01_Cloud_Environment_Setup.ipynb` | Lab 1 · Mon Aug 24, 7:45pm |
-| Aug 24 | 2 · Prompt Engineering | `labs/Lab_02_Prompt_Engineering.ipynb` | Lab 2 · Mon Aug 31, 7:45pm |
-| Aug 31 | 3 · Token Economics | `labs/Lab_03_Cost_Tracking.ipynb` | Lab 3 · Mon Sep 14, 7:45pm *(no session Sep 7)* |
-| Sep 14 | 4 · RAG | `demos/01_RAG_Pipeline_Demo.ipynb` | Lab 4 · **Tue Sep 22, 11:59pm** *(no session Sep 21)* |
-| Sep 21 | 5 · Vector Databases | *(build from scratch)* | Lab 5 · Mon Sep 28, 7:45pm · **Milestone 1 · 11:59pm** |
-| Sep 28 | 6 · Fine-tuning | `labs/Lab_06_Fine_Tuning.ipynb` *(Colab GPU)* | Lab 6 · Mon Oct 5, 7:45pm |
-| Oct 5 | 7 · Agents | `demos/02_LangGraph_Agents_Demo.ipynb` | Lab 7 · Mon Oct 12, 7:45pm |
-| Oct 12 | 8 · Multi-Agent | `labs/Lab_08_Multi_Agent_Systems.ipynb` | Lab 8 · Mon Oct 19, 7:45pm |
-| Oct 19 | 9 · Security | `demos/04_Security_Prompt_Injection_Demo.ipynb` | Lab 9 · Mon Oct 26, 7:45pm · **Milestone 2 · 11:59pm** |
-| Oct 26 | 10 · MLOps | `demos/03_MLflow_WandB_Demo.ipynb` | Lab 10 · Mon Nov 2, 7:45pm |
-| Nov 2 | 11 · Cloud Infra | `demos/05_Cloud_Platforms_Demo.ipynb` | Lab 11 · Mon Nov 9, 7:45pm · **Cloud Project · 11:59pm** |
-| Nov 9 | 12 · Evaluation | `labs/Lab_12_Evaluation_Framework.ipynb` | Lab 12 · Mon Nov 16, 7:45pm |
-| Nov 16 | 13 · Responsible AI | `labs/Lab_13_Responsible_AI.ipynb` | Lab 13 · Mon Nov 23, 7:45pm |
-| Nov 23 | 14 · Optimization | *(build from scratch)* | Lab 14 · Mon Nov 30, 7:45pm · **Final Project · Wed Dec 2, 11:59pm** |
+| Jan 11 | 1 · Foundations (kickoff) | `labs/Lab_01_Cloud_Environment_Setup.ipynb` | Lab 1 · **Tue Jan 19, 11:59pm** *(no session Jan 18)* |
+| Jan 18 | 2 · Prompt Engineering | `labs/Lab_02_Prompt_Engineering.ipynb` | Lab 2 · Mon Jan 25, 7:45pm |
+| Jan 25 | 3 · Token Economics | `labs/Lab_03_Cost_Tracking.ipynb` *(practice, not submitted)* | **Cloud Deployment Project, Part A · Mon Feb 1, 11:59pm** |
+| Feb 1 | 4 · RAG | `demos/01_RAG_Pipeline_Demo.ipynb` | Lab 4 · **Tue Feb 9, 11:59pm** *(no session Feb 8)* |
+| Feb 8 | 5 · Vector Databases | *(your project repository)* | **Milestone 1 · Mon Feb 15, 11:59pm** |
+| Feb 15 | 6 · Fine-tuning | `labs/Lab_06_Fine_Tuning.ipynb` *(Colab GPU)* | Lab 6 · Mon Feb 22, 7:45pm |
+| Feb 22 | 7 · Agents | `demos/02_LangGraph_Agents_Demo.ipynb` | Lab 7 · Mon Mar 1, 7:45pm |
+| Mar 1 | 8 · Multi-Agent | `labs/Lab_08_Multi_Agent_Systems.ipynb` | Lab 8 · Mon Mar 15, 7:45pm *(spring break Mar 6–14)* |
+| Mar 15 | 9 · Security | `demos/04_Security_Prompt_Injection_Demo.ipynb` *(reference)* | **Milestone 2 · Mon Mar 22, 11:59pm** |
+| Mar 22 | 10 · MLOps | `demos/03_MLflow_WandB_Demo.ipynb` | Lab 10 · Mon Mar 29, 7:45pm |
+| Mar 29 | 11 · Cloud Infra | `demos/05_Cloud_Platforms_Demo.ipynb` *(reference)* | **Cloud Deployment Project, Part B · Mon Apr 5, 11:59pm** |
+| Apr 5 | 12 · Evaluation | `labs/Lab_12_Evaluation_Framework.ipynb` | Lab 12 · Mon Apr 12, 7:45pm |
+| Apr 12 | 13 · Responsible AI | `labs/Lab_13_Responsible_AI.ipynb` | Lab 13 · Mon Apr 19, 7:45pm |
+| Apr 19 | 14 · Optimization | *(your project repository)* | **Final Project · Mon Apr 26, 11:59pm** |
 
-Labs are due before the Monday live session that debriefs them. Submit completed notebooks in Canvas.
+One thing is due each week: a lab or a stage of your course project. Labs are due before the Monday live session that debriefs them, or Tuesday night when Monday has no session. Project stages are due at 11:59pm. You build the project in your own repository; the Course Project Guide in Canvas shows how the stages fit together. Submit everything in Canvas. If a date here and a date in Canvas ever differ, Canvas is right.
 
 ## Repo layout
 
@@ -69,7 +71,7 @@ requirements-extras.txt   Lab 6 (GPU) and Lab 8 (agent frameworks) notes
 
 ## Something broken?
 
-You're the first cohort to take this course, and the tools it covers change under it. If a cell errors, a library moved, or a model behaves differently than the notebook expects: post in the **Questions & Course Feedback** thread in Canvas (helps everyone), or open an issue here. Fixes ship during the semester, not after.
+The tools this course covers change under it. If a cell errors, a library moved, or a model behaves differently than the notebook expects: post in the **Questions & Course Feedback** thread in Canvas (helps everyone), or open an issue here. Fixes ship during the semester, not after.
 
 ## Academic integrity
 
