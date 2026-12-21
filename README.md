@@ -45,7 +45,7 @@ That's it. LangChain, LangGraph, CrewAI, and AutoGen all pick up the gateway aut
 | Jan 11 | 1 · Foundations (kickoff) | `labs/Lab_01_Cloud_Environment_Setup.ipynb` | Lab 1 · **Tue Jan 19, 11:59pm** *(no session Jan 18)* |
 | Jan 18 | 2 · Prompt Engineering | `labs/Lab_02_Prompt_Engineering.ipynb` | Lab 2 · Mon Jan 25, 7:45pm |
 | Jan 25 | 3 · Token Economics | `labs/Lab_03_Cost_Tracking.ipynb` *(practice, not submitted)* | **Cloud Deployment Project, Part A · Mon Feb 1, 11:59pm** |
-| Feb 1 | 4 · RAG | `demos/01_RAG_Pipeline_Demo.ipynb` | Lab 4 · **Tue Feb 9, 11:59pm** *(no session Feb 8)* |
+| Feb 1 | 4 · RAG | `demos/01_RAG_Pipeline_Demo.ipynb` | Lab 4 · Mon Feb 8, 7:45pm |
 | Feb 8 | 5 · Vector Databases | *(your project repository)* | **Milestone 1 · Mon Feb 15, 11:59pm** |
 | Feb 15 | 6 · Fine-tuning | `labs/Lab_06_Fine_Tuning.ipynb` *(Colab GPU)* | Lab 6 · Mon Feb 22, 7:45pm |
 | Feb 22 | 7 · Agents | `demos/02_LangGraph_Agents_Demo.ipynb` | Lab 7 · Mon Mar 1, 7:45pm |
