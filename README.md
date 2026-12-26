@@ -55,7 +55,7 @@ That's it. LangChain, LangGraph, CrewAI, and AutoGen all pick up the gateway aut
 | Mar 29 | 11 · Cloud Infra | `demos/05_Cloud_Platforms_Demo.ipynb` *(reference)* | **Cloud Deployment Project, Part B · Mon Apr 5, 11:59pm** |
 | Apr 5 | 12 · Evaluation | `labs/Lab_12_Evaluation_Framework.ipynb` | Lab 12 · Mon Apr 12, 7:45pm |
 | Apr 12 | 13 · Responsible AI | `labs/Lab_13_Responsible_AI.ipynb` | Lab 13 · Mon Apr 19, 7:45pm |
-| Apr 19 | 14 · Optimization | *(your project repository)* | **Final Project · Mon Apr 26, 11:59pm** |
+| Apr 19 | 14 · Optimization | *(your project repository)* | **Final Project · Mon May 3, 11:59pm** *(show and tell at the May 3 session)* |
 
 One thing is due each week: a lab or a stage of your course project. Labs are due before the Monday live session that debriefs them, or Tuesday night when Monday has no session. Project stages are due at 11:59pm. You build the project in your own repository; the Course Project Guide in Canvas shows how the stages fit together. Submit everything in Canvas. If a date here and a date in Canvas ever differ, Canvas is right.
 
